@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "askatbhai.aternos.me:37324",
+    "ip": "askatbhai.aternos.me",
     "port": 37324,
     "version": "1.20.1",
     "try-creative": false
